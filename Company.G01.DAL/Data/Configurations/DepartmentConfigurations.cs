@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 
 namespace Company.G01.DAL.Data.Configurations
 {
-    internal class DepartmentConfigurations
+    public class DepartmentConfigurations
     {
         public void Configure(EntityTypeBuilder<Department> builder)
         {
